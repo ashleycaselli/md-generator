@@ -1,3 +1,22 @@
+## [1.0.72](https://github.com/ashleycaselli/md-generator/compare/1.0.71...1.0.72) (2026-12-26)
+
+### Dependency updates
+
+* **core-deps:** update dependency python-dotenv to v1.2.5 ([#326](https://github.com/ashleycaselli/md-generator/issues/326)) ([8ad6f4b](https://github.com/ashleycaselli/md-generator/commit/8ad6f4b3afa79f84bc0417071583e1bdcc4f323a))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#324](https://github.com/ashleycaselli/md-generator/issues/324)) ([e1d7167](https://github.com/ashleycaselli/md-generator/commit/e1d7167e1678b207e3487ac434eb5cdb30d67dbf))
+* **deps:** update dependency node to 26.13 ([#318](https://github.com/ashleycaselli/md-generator/issues/318)) ([94f6cb1](https://github.com/ashleycaselli/md-generator/commit/94f6cb19b0ec05dfa2461bff3ef6278c7436d738))
+* **deps:** update dependency node to v26 ([#316](https://github.com/ashleycaselli/md-generator/issues/316)) ([6042c35](https://github.com/ashleycaselli/md-generator/commit/6042c35f05fd06f885d43e37d31cd2d78d7b7721))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.159 ([#319](https://github.com/ashleycaselli/md-generator/issues/319)) ([5630e4d](https://github.com/ashleycaselli/md-generator/commit/5630e4d63cc6424c17fb66195296a2c54589d6ba))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.160 ([#321](https://github.com/ashleycaselli/md-generator/issues/321)) ([901ee6a](https://github.com/ashleycaselli/md-generator/commit/901ee6a2cbea3637fca7456080e6e67d19d3c2d2))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.167 ([#323](https://github.com/ashleycaselli/md-generator/issues/323)) ([03e2529](https://github.com/ashleycaselli/md-generator/commit/03e2529168b1b4a484312fda966be49aa6fd4228))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.168 ([#325](https://github.com/ashleycaselli/md-generator/issues/325)) ([c3b5f21](https://github.com/ashleycaselli/md-generator/commit/c3b5f212584b7a8ced1892ac8caba874b90e5de2))
+* **deps:** update docker/login-action action to v4.8.0 ([#320](https://github.com/ashleycaselli/md-generator/issues/320)) ([b2e1f8e](https://github.com/ashleycaselli/md-generator/commit/b2e1f8e4b67a057d575c9493a44a63ee57567366))
+* **deps:** update node.js to 26.15 ([#322](https://github.com/ashleycaselli/md-generator/issues/322)) ([0e8c0b9](https://github.com/ashleycaselli/md-generator/commit/0e8c0b902f67af2f33ef480c57b3ef5df1cae53d))
+* **deps:** update node.js to v26 ([#317](https://github.com/ashleycaselli/md-generator/issues/317)) ([322ed6e](https://github.com/ashleycaselli/md-generator/commit/322ed6eb20ea6dbdefe4958105087ff5f61c377b))
+
 ## [1.0.71](https://github.com/ashleycaselli/md-generator/compare/1.0.70...1.0.71) (2026-10-28)
 
 ### Dependency updates
